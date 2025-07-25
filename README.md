@@ -4,7 +4,7 @@ This repository contains code used to extract and label handwritten markings on 
 
 1. Extract Markings
 
-Runs inference using the model weights saved at `grounding_dino_model.pth`. Then processes these predictions into de-duplicated markings extractions using the functions stored in `extraction_utils.py`. The processing functions can be easily modified to ingest predictions from any object detection model. Initializing the inferencer object relies on code from the open-mmlab/mmdetection package (Chen, K., Wang, J., Pang, J., Cao, Y., Xiong, Y., Li, X., Sun, S., Feng, W., Liu, Z., Xu, J., Zhang, Z., Cheng, D., Zhu, C., Cheng, T., Zhao, Q., Li, B., Lu, X., Zhu, R., Wu, Y., Dai, J., Wang, J., Shi, J., Ouyang, W., Loy, C. C., Lin, D. MMDetection: Open MMLab Detection Toolbox and Benchmark. arXiv 2019, arXiv:1906.07155). We reccomend you fork this package. To run the inference code, you will need the following files: 
+Runs inference using the model weights saved at `grounding_dino_model.pth`. Then processes these predictions into de-duplicated markings extractions using the functions stored in `extraction_utils.py`. The processing functions can be easily modified to ingest predictions from any object detection model. Initializing the inferencer object relies on code from the open-mmlab/mmdetection package<sup>*</sup>. We reccomend you fork this package. To run the inference code, you will need the following files: 
 
 - `configs/_base_/datasets/coco_detection.py`
 - `configs/_base_/default_runtime.py`
@@ -35,3 +35,5 @@ For the extraction environment, the following specific installation steps need t
     ```
     
 You will also need to fork https://github.com/open-mmlab/mmdetection and clone the files listed above.
+
+<sup>*</sup>Chen, K., Wang, J., Pang, J., Cao, Y., Xiong, Y., Li, X., Sun, S., Feng, W., Liu, Z., Xu, J., Zhang, Z., Cheng, D., Zhu, C., Cheng, T., Zhao, Q., Li, B., Lu, X., Zhu, R., Wu, Y., Dai, J., Wang, J., Shi, J., Ouyang, W., Loy, C. C., Lin, D. MMDetection: Open MMLab Detection Toolbox and Benchmark. arXiv 2019, arXiv:1906.07155
