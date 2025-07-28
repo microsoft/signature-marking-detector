@@ -4,7 +4,7 @@ This repository contains code used to extract and label handwritten markings on 
 
 1. Extract Markings
 
-Runs inference using the model weights saved at `grounding_dino_model.pth`. Then processes these predictions into de-duplicated markings extractions using the functions stored in `extraction_utils.py`. The processing functions can be easily modified to ingest predictions from any object detection model. Initializing the inferencer object relies on code from the open-mmlab/mmdetection package<sup>*</sup>. We reccomend you fork this package. To run the inference code, you will need the following files: 
+Runs inference using the model weights which are published at `https://zenodo.org/records/16423661`. If this is your first time using the repository, the model weights will be downloaded to your local environment. After inference, the predictions are post-processed to arrive at de-duplicated handwritten marking extractions using the functions stored in `extraction_utils.py`. The processing functions can be easily modified to ingest predictions from any object detection model. Initializing the inferencer object relies on code from the open-mmlab/mmdetection package<sup>*</sup>. We reccomend you fork this package. To run the inference code, you will need the following files: 
 
 - `configs/_base_/datasets/coco_detection.py`
 - `configs/_base_/default_runtime.py`
