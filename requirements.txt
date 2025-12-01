@@ -11,7 +11,7 @@ cryptography==44.0.2
 cycler==0.12.1
 fairscale==0.4.13
 filelock==3.14.0
-fonttools==4.56.0
+fonttools==4.61.0
 fsspec==2025.3.0
 huggingface-hub==0.29.3
 importlib-metadata==8.5.0
