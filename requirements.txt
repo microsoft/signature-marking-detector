@@ -10,7 +10,7 @@ crcmod==1.7
 cryptography==44.0.2
 cycler==0.12.1
 fairscale==0.4.13
-filelock==3.14.0
+filelock==3.20.1
 fonttools==4.56.0
 fsspec==2025.3.0
 huggingface-hub==0.29.3
