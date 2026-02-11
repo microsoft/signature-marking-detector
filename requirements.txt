@@ -7,7 +7,7 @@ click==8.1.8
 colorama==0.4.6
 contourpy==1.1.1
 crcmod==1.7
-cryptography==44.0.2
+cryptography==46.0.5
 cycler==0.12.1
 fairscale==0.4.13
 filelock==3.14.0
